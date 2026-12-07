@@ -132,13 +132,13 @@ Do not commit actual API keys, database passwords, or other sensitive credential
 Clone the repository:
 
 ```bash
-git clone https://github.com/sumuongit/cln-data-transfer-console-app.git
+git clone https://github.com/sumuongit/rivile-sql-server-data-transfer.git
 ```
 
 Navigate to the project directory:
 
 ```bash
-cd cln-data-transfer-console-app/DataTransferConsoleAppDotnetCore
+cd rivile-sql-server-data-transfer/DataTransferConsoleAppDotnetCore
 ```
 
 Restore NuGet packages:
